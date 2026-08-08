@@ -17,6 +17,8 @@ import {
 	useState,
 } from "react"
 import { Streamdown } from "streamdown"
+import "katex/dist/katex.min.css"
+import "streamdown/styles.css"
 import { Button } from "@/components/ui/button"
 import { ButtonGroup, ButtonGroupText } from "@/components/ui/button-group"
 import {
